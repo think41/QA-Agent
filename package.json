@@ -1,0 +1,28 @@
+{
+  "name": "qa-agent",
+  "version": "1.0.0",
+  "description": "Simple React app with login form",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "node server.js",
+    "create-sample-tests": "node scripts/createSampleTestFile.js"
+  },
+  "dependencies": {
+    "@copilotkit/react-core": "^1.50.1",
+    "@copilotkit/react-textarea": "^1.50.1",
+    "@copilotkit/react-ui": "^1.50.1",
+    "@copilotkit/runtime": "^1.50.1",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.20.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^5.0.8"
+  }
+}
